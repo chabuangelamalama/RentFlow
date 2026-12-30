@@ -1,4 +1,4 @@
-# 🏠 RentFlow
+#  RentFlow
 
 **A Rental Management & Automation System**
 
@@ -6,7 +6,7 @@ RentFlow is a property-management system designed to simplify rental operations 
 
 The project focuses on building a secure, reliable backend system that handles rental data and financial records accurately.
 
-## 🎯 Problem Statement
+##  Problem Statement
 
 Managing rental properties manually can become difficult as the number of tenants and properties increases.
 
@@ -53,7 +53,7 @@ These processes are time-consuming and can lead to missed payments, duplicate re
 - Tenant payment histories.
 - Property-level rental performance.
 
-## 🔐 Security Features
+##  Security Features
 
 Security is a core engineering consideration in RentFlow.
 
@@ -71,7 +71,7 @@ Planned security controls include:
 
 Sensitive configuration files such as `.env` will never be committed to version control.
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 | Technology | Purpose |
 |---|---|
@@ -81,7 +81,7 @@ Sensitive configuration files such as `.env` will never be committed to version 
 | SQL | Database queries and management |
 | Git & GitHub | Version control |
 
-## 🏗️ Architecture
+##  Architecture
 
 RentFlow follows a **Modular Monolith Architecture**.
 
@@ -115,7 +115,7 @@ RentFlow/
 └── .gitignore
 ```
 
-## ⚙️ Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -175,7 +175,7 @@ API documentation will be available at:
 http://127.0.0.1:8000/docs
 ```
 
-## 🧪 Testing
+##  Testing
 
 The project will use automated tests to validate:
 
@@ -186,7 +186,7 @@ The project will use automated tests to validate:
 - Database transaction integrity.
 - Automated reminder workflows.
 
-## 🗺️ Development Roadmap
+##  Development Roadmap
 
 - [x] Define project scope and requirements.
 - [x] Establish modular backend architecture.
@@ -201,7 +201,7 @@ The project will use automated tests to validate:
 - [ ] Implement comprehensive security testing.
 - [ ] Deploy the application.
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - Mobile money payment integration.
 - Advanced financial analytics.
@@ -209,7 +209,7 @@ The project will use automated tests to validate:
 - More advanced notification channels.
 - Expanded property management capabilities.
 
-## 👩🏽‍💻 Project Focus
+##  Project Focus
 
 RentFlow is a practical backend engineering project exploring:
 
